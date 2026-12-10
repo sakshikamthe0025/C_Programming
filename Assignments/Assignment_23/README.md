@@ -1,6 +1,6 @@
 Assignment 23 – C Programming
 
-This folder contains the solutions for Assignment 7.
+This folder contains the solutions for Assignment 23.
 
 Programs :
 
